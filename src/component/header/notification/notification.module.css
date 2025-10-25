@@ -1,0 +1,130 @@
+.bellContainer {
+  position: relative;
+  display: inline-block;
+}
+.bellButton:hover{
+    color: #f9f9f9;
+}
+
+.bellButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.bellIcon {
+  width: 24px;
+  height: 24px;
+  color: #7e3b92;
+}
+.bellIcon:hover{
+    color: #f9f9f9;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  width: 300px;
+  z-index: 10;
+  padding: 10px;
+}
+
+.heading {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.notification {
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+  transition: background 0.2s;
+}
+
+.notification:hover {
+  background-color: #f2f2f2;
+}
+
+.unread {
+  background-color: #eef3ff;
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  font-size: 12px;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.accept {
+  background-color: #4caf50;
+  color: white;
+}
+
+.reject {
+  background-color: #f44336;
+  color: white;
+}
+
+.accept:hover {
+  background-color: #45a049;
+}
+
+.reject:hover {
+  background-color: #d32f2f;
+}
+
+.accepted {
+  color: #4caf50;
+  font-size: 12px;
+  margin-top: 6px;
+  display: block;
+}
+
+.rejected {
+  color: #f44336;
+  font-size: 12px;
+  margin-top: 6px;
+  display: block;
+}
+
+.time {
+  display: block;
+  font-size: 10px;
+  color: #777;
+  margin-top: 4px;
+}
+
+.empty {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  padding: 12px;
+}

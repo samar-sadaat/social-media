@@ -1,0 +1,89 @@
+/* Container to center the form */
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #0acc9b80;
+  border-radius: 16px;
+  margin: 0 10px;
+  padding: 20px;
+}
+
+/* Card box */
+.formCard {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #7e3b92;
+}
+
+/* Form fields layout */
+.formFields {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Input fields */
+.input {
+  width: 350px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Password toggle button */
+.relative {
+  position: relative;
+}
+
+.relative button {
+  position: absolute;
+  right: 10px;
+  top: 20%;
+  background: none;
+  border: none;
+  font-size: 0.9rem;
+  color: #7e3b92;
+  cursor: pointer;
+}
+
+/* Submit button */
+.btn {
+  background: #7e3b92;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btn:hover {
+  background: #9325b4d0;
+}

@@ -1,0 +1,94 @@
+.postContainer {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.postCard {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 16px 0;
+    padding: 16px;
+    background-color: #fff;
+    max-width: 600px;
+}
+
+.postHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.postUser{
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.userAvatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.userName {
+    margin: 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+.timeBox{
+    display: flex;
+    gap: 10px;
+}
+.postTime {
+    font-size: 12px;
+    color: gray;
+}
+
+.postBody {
+    margin-top: 8px;
+}
+
+.postTitle {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.postDescription {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.postImage {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.postMedia {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.imageMedia,
+.videoPlayer {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* .section{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+} */

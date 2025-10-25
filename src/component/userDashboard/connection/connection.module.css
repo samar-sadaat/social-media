@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+}
+
+.button {
+  background-color: #7e3b92;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px #7e3b92a6(37, 99, 235, 0.3);
+}
+
+/* .button:hover:not(:disabled) {
+  background-color: #7e3b92;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px #7e3b928f(37, 99, 235, 0.4);
+}
+
+.button:hover:not(:disabled) {
+  opacity: 0.6;
+  cursor: not-allowed;
+} */
+
+.loading {
+  background-color: #7e3b92;
+}
+
+.message {
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+
+
+.unfollow {
+  background-color: #7e3b92;
+}
+
+.unfollow:hover:not(:disabled) {
+  background-color: #7e3b92;
+}
+
+.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
